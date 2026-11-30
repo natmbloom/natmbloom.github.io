@@ -1,0 +1,6 @@
+# Old design previews and backups stay on this computer
+design-options/
+
+# Windows clutter
+desktop.ini
+Thumbs.db
