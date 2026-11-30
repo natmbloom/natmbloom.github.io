@@ -232,7 +232,13 @@ h1, h2, h3, h4, .brand { font-family: "Newsreader", Georgia, serif; line-height:
 .feature-button:hover { background: #24365c; transform: translateY(-2px); box-shadow: 0 14px 28px rgba(19,33,60,.26); }
 .feature-button:hover .arrow { translate: 6px 0; }
 .feature-button:active { transform: translateY(1px); }
-@media (max-width: 860px) { .feature-button { padding: 20px; gap: 14px; } .feature-button strong { font-size: 23px; } }
+/* button size scales smoothly from small phones to desktops */
+.feature-button { gap: clamp(12px, 2.4vw, 20px); padding: clamp(16px, 3vw, 24px) clamp(16px, 3.4vw, 28px); }
+.feature-button strong { font-size: clamp(20px, 17px + 1.1vw, 28px); }
+.feature-button strong + span { font-size: clamp(14px, 13px + .25vw, 15px); }
+.feature-button .arrow { flex: none; font-size: clamp(26px, 20px + 1.8vw, 34px); }
+/* home page buttons: equal full width on phones */
+@media (max-width: 480px) { .actions .button { flex: 1 1 100%; justify-content: center; text-align: center; } }
 @media (prefers-reduced-motion: reduce) { .feature-button:hover, .feature-button:hover .arrow { transform: none; translate: none; } }
 
 /* very small phones */
