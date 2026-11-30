@@ -218,6 +218,11 @@ h1, h2, h3, h4, .brand { font-family: "Newsreader", Georgia, serif; line-height:
 @media (prefers-reduced-motion: reduce) { .research-hub .card-mark { transition: none; } }
 
 /* contact icons */
-.contact .icon { display: inline-block; width: 18px; height: 18px; margin-right: 9px; vertical-align: -4px; flex: none; }
+.contact .icon { display: inline-block; width: 1.1em; height: 1.1em; margin-right: .5em; vertical-align: -.2em; }
 .foot .contact .email { margin-bottom: 8px; }
 .foot .contact a.linkedin { display: inline-block; margin-top: 2px; font-size: 15px; }
+
+.foot .contact .email, .foot .contact a { overflow-wrap: anywhere; }
+
+/* very small phones */
+@media (max-width: 370px) { .top ul { flex-wrap: wrap; justify-content: flex-start; gap: 0 18px; } }
