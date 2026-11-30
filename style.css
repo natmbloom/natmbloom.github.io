@@ -216,3 +216,8 @@ h1, h2, h3, h4, .brand { font-family: "Newsreader", Georgia, serif; line-height:
   .research-hub .box-name:nth-child(-n+2) .box-text strong, .research-hub .box-name .box-text strong { font-size: 31px; }
 }
 @media (prefers-reduced-motion: reduce) { .research-hub .card-mark { transition: none; } }
+
+/* contact icons */
+.contact .icon { display: inline-block; width: 18px; height: 18px; margin-right: 9px; vertical-align: -4px; flex: none; }
+.foot .contact .email { margin-bottom: 8px; }
+.foot .contact a.linkedin { display: inline-block; margin-top: 2px; font-size: 15px; }
